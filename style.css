@@ -1,0 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #000;
+}
+p{
+    font-size: 12px;
+    line-height: 8px;
+    text-align: justify;
+    background: url(babyq.jpg);
+    background-attachment: auto;
+    -webkit-background-size: auto;
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: rgba(255, 255, 255, 0);
+}
